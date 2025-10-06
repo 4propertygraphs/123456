@@ -1,0 +1,26 @@
+[
+  {
+    "SitePrefix": "KNAM",
+    "AgencyName": "Casey Kennedy Estate Agents",
+    "DaftApiKey": "your_daft_api_key_here",
+    "MyHomeApiKey": "your_myhome_api_key_here",
+    "MyHomeGroupId": 12345,
+    "WordPressUrl": "https://caseykennedy.ie"
+  },
+  {
+    "SitePrefix": "BSKY",
+    "AgencyName": "Blue Sky Property",
+    "DaftApiKey": "your_daft_api_key_here",
+    "MyHomeApiKey": "your_myhome_api_key_here",
+    "MyHomeGroupId": 12346,
+    "WordPressUrl": "https://blueskyproperties.ie"
+  },
+  {
+    "SitePrefix": "4PM1",
+    "AgencyName": "4PM Demo Estates",
+    "DaftApiKey": "demo_daft_key",
+    "MyHomeApiKey": "demo_myhome_key",
+    "MyHomeGroupId": 99999,
+    "WordPressUrl": null
+  }
+]
